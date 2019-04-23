@@ -1,6 +1,4 @@
-Welcome to the Sideload's Wiki
 
-**Getting started**
 
 **What is Sideload?** 
 Sideload is an extensive IPA library for Self-Signers that prefer to download their applications under their own Apple ID to prevent revokes...
