@@ -9,10 +9,10 @@ Before jumping straight into action or installing applications as if it was Twea
 **I do not have a PC/Laptop**
  unfortunately you will have to wait until TweakBox is signed, to check the certifctae status please check https://twitter.com/TweakBoxApp or https://sentryapp.fun/
 
-**What if I am not jailbroken?** stick to the regular TweakBox. This site was made as an alternate service to TweakBox. Occasionally we would have signed apps appear on here, and will notify you via application descriptions.
+**What if I am not jailbroken?** stick to the regular TweakBox. This site was made as an alternate service to TweakBox. Occasionally we would have signed apps appear on here and will notify you via application descriptions.
 
 **What if I am jailbroken?**
- you have 2 options when using Sideload
+you have 2 options when using Sideload
 
 **AppSync**
  AppSync Unified is a tweak that patches installs to allow for the installation of unsigned, fakesigned, or ad-hoc signed IPA packages on an iOS device. (you can install apps as if they weren't revoked)
@@ -38,3 +38,11 @@ Steps
 Open Impactor (Make sure your device is connected to your computer using the charging cable) Get the iPA ready, click on the icon below to start the animation and that's all! The app should now be installed!
 
 [![Cydia Impactor](http://www.cydiaimpactor.com/logo.png)](https://sideload.tweakboxapp.com/impactor/vid.mp4)
+
+
+**NEW**
+
+We now have an tutorial on how to use Sideload click the image below to watch! 
+[![Official Guide](http://tinyimg.io/i/msghOU0.jpeg)](https://youtu.be/QdWdXwQl0Xg)
+
+Credits to: @jvvks (Jack) for making the video.
