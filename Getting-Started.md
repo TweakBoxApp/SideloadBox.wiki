@@ -37,7 +37,7 @@ Steps
 
 Open Impactor (Make sure your device is connected to your computer using the charging cable) Get the iPA ready, click on the icon below to start the animation and that's all! The app should now be installed!
 
-[![Cydia Impactor](http://www.cydiaimpactor.com/logo.png)](https://sideload.tweakboxapp.com/impactor/vid.mp4)
+[![Cydia Impactor](https://github.com/Dragonblitz10/TweakBoxAssets/blob/master/ImpactorLogo.jpg)](https://sideload.tweakboxapp.com/impactor/vid.mp4)
 
 
 **NEW**
@@ -46,3 +46,5 @@ We now have an tutorial on how to use Sideload click the image below to watch!
 [![Official Guide](http://tinyimg.io/i/msghOU0.jpeg)](https://youtu.be/QdWdXwQl0Xg)
 
 Credits to: @jvvks (Jack) for making the video.
+
+**Common Issues**: [click here](https://github.com/TweakBoxApp/SideloadBox/wiki/Common-Issues)
